@@ -10,7 +10,7 @@ Eight projects from my undergraduate work and graduate training at Dawlance. Eac
 | --- | --- | --- |
 | [BraillePlayAI](https://github.com/aamiralimashori/braillegenai) | How can practice activities support Braille learners? | University team project |
 | [RefriScan](https://github.com/aamiralimashori/refriscan) | How can engineers check that a measurement is recent? | Industrial project owned by Dawlance |
-| [IoT health monitoring](https://github.com/aamiralimashori/iot-health-monitoring) | How can a sensor reading be displayed locally and viewed remotely? | [Prototype and bench checks](https://github.com/aamiralimashori/iot-health-monitoring#bench-checks) |
+| [IoT health monitoring](https://github.com/aamiralimashori/iot-health-monitoring) | How can a sensor reading be displayed locally and viewed remotely? | [Run a serial replay](https://github.com/aamiralimashori/iot-health-monitoring#try-it-without-sensors) |
 | [Motion-activated lighting](https://github.com/aamiralimashori/arduino-lights-automation) | How does a motion signal translate into an active-low relay output? | [Arduino sketch](https://github.com/aamiralimashori/arduino-lights-automation/tree/main/motion_light) |
 
 ## Data, automation and networks
@@ -32,4 +32,4 @@ python performance-test/analyse.py
 
 ![Two simulated test curves, one with an interruption before the signal settles](performance-test/comparison.svg)
 
-The Dawlance projects are engineering case studies. The data and analysis example here are independent illustrations. Company source code, production readings and internal diagrams remain private.
+The public exercises use fictional data. RefriScan belongs to Dawlance. The original project files are private.
