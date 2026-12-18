@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 928 402" role="img" aria-labelledby="title desc">
+<title id="title">Time to three consecutive samples in range</title>
+<desc id="desc">Two simulated temperatures measured every two minutes. Circles mark the first complete window.</desc>
+<rect width="928" height="402" rx="16" fill="#f9fbfd"/>
+<g font-family="system-ui, sans-serif" fill="#172e42">
+<text x="32" y="37" font-size="22" font-weight="700">When does each signal settle?</text>
+<text x="894" y="36" text-anchor="end" font-size="14">SYNTHETIC DATA</text>
+<rect x="72" y="265.5" width="792" height="39.0" fill="#d8e8f6"/>
+<text x="72" y="100" font-size="14">Temperature (°C)</text>
+<text x="864" y="100" text-anchor="end" font-size="14">Shaded band  3.5–4.5 °C</text>
+<path d="M72 324h792" stroke="#cad6e1"/>
+<text x="53" y="329" text-anchor="end" font-size="14">3</text>
+<path d="M72 285h792" stroke="#cad6e1"/>
+<text x="53" y="290" text-anchor="end" font-size="14">4</text>
+<path d="M72 246h792" stroke="#cad6e1"/>
+<text x="53" y="251" text-anchor="end" font-size="14">5</text>
+<path d="M72 207h792" stroke="#cad6e1"/>
+<text x="53" y="212" text-anchor="end" font-size="14">6</text>
+<path d="M72 168h792" stroke="#cad6e1"/>
+<text x="53" y="173" text-anchor="end" font-size="14">7</text>
+<path d="M72 129h792" stroke="#cad6e1"/>
+<text x="53" y="134" text-anchor="end" font-size="14">8</text>
+<text x="72" y="350" text-anchor="middle" font-size="14">0</text>
+<text x="160" y="350" text-anchor="middle" font-size="14">2</text>
+<text x="248" y="350" text-anchor="middle" font-size="14">4</text>
+<text x="336" y="350" text-anchor="middle" font-size="14">6</text>
+<text x="424" y="350" text-anchor="middle" font-size="14">8</text>
+<text x="512" y="350" text-anchor="middle" font-size="14">10</text>
+<text x="600" y="350" text-anchor="middle" font-size="14">12</text>
+<text x="688" y="350" text-anchor="middle" font-size="14">14</text>
+<text x="776" y="350" text-anchor="middle" font-size="14">16</text>
+<text x="864" y="350" text-anchor="middle" font-size="14">18</text>
+<text x="468" y="381" text-anchor="middle" font-size="15">Elapsed time (minutes)</text>
+<path d="M72 65h36" stroke="#006e68" stroke-width="4"/>
+<text x="120" y="70" font-size="16" font-weight="600">Steady · 10 min</text>
+<circle cx="72" cy="129.0" r="3.5" fill="#006e68"/>
+<path d="M72 129.0L160 203.1" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="160" cy="203.1" r="3.5" fill="#006e68"/>
+<path d="M160 203.1L248 242.1" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="248" cy="242.1" r="3.5" fill="#006e68"/>
+<path d="M248 242.1L336 269.4" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="336" cy="269.4" r="3.5" fill="#006e68"/>
+<path d="M336 269.4L424 285.0" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="424" cy="285.0" r="3.5" fill="#006e68"/>
+<path d="M424 285.0L512 288.9" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="512" cy="288.9" r="3.5" fill="#006e68"/>
+<circle cx="512" cy="288.9" r="7" fill="white" stroke="#006e68" stroke-width="4"/>
+<path d="M512 288.9L600 281.1" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="600" cy="281.1" r="3.5" fill="#006e68"/>
+<path d="M600 281.1L688 285.0" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="688" cy="285.0" r="3.5" fill="#006e68"/>
+<path d="M688 285.0L776 281.1" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="776" cy="281.1" r="3.5" fill="#006e68"/>
+<path d="M776 281.1L864 285.0" stroke="#006e68" stroke-width="3" fill="none"/>
+<circle cx="864" cy="285.0" r="3.5" fill="#006e68"/>
+<path d="M337 65h36" stroke="#bb4919" stroke-width="4" stroke-dasharray="8 5"/>
+<text x="385" y="70" font-size="16" font-weight="600">Interrupted · 16 min</text>
+<circle cx="72" cy="121.2" r="3.5" fill="#bb4919"/>
+<path d="M72 121.2L160 179.7" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="160" cy="179.7" r="3.5" fill="#bb4919"/>
+<path d="M160 179.7L248 230.4" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="248" cy="230.4" r="3.5" fill="#bb4919"/>
+<path d="M248 230.4L336 277.2" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="336" cy="277.2" r="3.5" fill="#bb4919"/>
+<path d="M336 277.2L424 281.1" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="424" cy="281.1" r="3.5" fill="#bb4919"/>
+<path d="M424 281.1L512 249.9" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="512" cy="249.9" r="3.5" fill="#bb4919"/>
+<path d="M512 249.9L600 269.4" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="600" cy="269.4" r="3.5" fill="#bb4919"/>
+<path d="M600 269.4L688 281.1" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="688" cy="281.1" r="3.5" fill="#bb4919"/>
+<path d="M688 281.1L776 285.0" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="776" cy="285.0" r="3.5" fill="#bb4919"/>
+<circle cx="776" cy="285.0" r="7" fill="white" stroke="#bb4919" stroke-width="4"/>
+<path d="M776 285.0L864 288.9" stroke="#bb4919" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<circle cx="864" cy="288.9" r="3.5" fill="#bb4919"/>
+</g>
+</svg>
