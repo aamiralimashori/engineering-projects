@@ -2,18 +2,22 @@
 
 **Aamir Ali** · Electronic Engineering, MUET Jamshoro · [Portfolio](https://aamiralimashori.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/aamiralimashori/)
 
-Eight engineering exercises using fictional inputs.
+**[Open all eight live demos](https://aamiralimashori.pages.dev/demos/)** · No download or sign-in required.
 
 ## Try a project in one minute
 
-**[Download all eight demos](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip)** · Extract the ZIP and open **demos.html** in a browser. You can also [open the file on GitHub](demos.html) and use **Download raw file**. The demos work offline with JavaScript enabled.
+I made a browser exercise for each project. Type a word in the Braille alphabet example, move the clock in the measurement example or change one point in the refrigerator test.
+
+[![Aamir Ali’s interactive gallery of eight engineering exercises](gallery/live-preview.png)](https://aamiralimashori.pages.dev/demos/)
+
+For offline use, [download the ZIP](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip), extract it and open **demos.html**. The first two offline exercises are separate simulations. The university prototype and Dawlance’s RefriScan implementation are private.
 
 ## What to try next
 
 | Project and source | Change one thing |
 | --- | --- |
-| [BraillePlayAI](https://github.com/aamiralimashori/braillegenai) | Use the independent exercise with invented answers. |
-| [RefriScan](https://github.com/aamiralimashori/refriscan) | Explore how a simulated reading goes out of date. |
+| [BraillePlayAI](https://aamiralimashori.pages.dev/demos/brailleplayai/) | Change CAT to CAR in the alphabet exercise and compare the final Braille cell. |
+| [RefriScan](https://aamiralimashori.pages.dev/demos/refriscan/) | Advance a fictional clock and see how the same displayed temperature can go out of date. |
 | [Cooling lab](cooling-lab/) | Stop the updates. Can you tell a frozen display from a steady temperature? |
 | [Refrigerator test analysis](performance-test/) | Lower the reading at minute 10 from 4.9 to 4.3 °C. Watch the second run finish six minutes earlier. |
 | [IoT health monitoring](https://github.com/aamiralimashori/iot-health-monitoring) | Restore Wi-Fi on sample 4, then remove a measurement. Compare the two serial messages. |
@@ -21,7 +25,7 @@ Eight engineering exercises using fictional inputs.
 | [Edge NLP](https://github.com/aamiralimashori/edge-nlp-customer-feedback) | Write a mixed review. See which words the small browser classifier ignores. |
 | [VLAN classroom model](vlan-lab/) | Compare neighbouring PCs with a pair on opposite sides of the diagram. |
 
-The public exercises use fictional data. RefriScan belongs to Dawlance. The original project files are private.
+The public examples use fictional readings and classroom data. RefriScan belongs to Dawlance. No original project software or company records are included for RefriScan or BraillePlayAI.
 
 ## Check a result in Python
 
