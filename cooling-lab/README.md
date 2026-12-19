@@ -2,28 +2,22 @@
 
 **Dawlance · Graduate engineering traineeship · 2026**
 
-When a temperature reading appears on a screen, which instrument produced it, and how did it get there? I mapped the electrical and communication links in the cooling labs and built an animated view of those connections.
+A number on a screen can stay the same for two very different reasons. The refrigerator may have settled, or the screen may have stopped receiving updates.
 
 I made a simplified illustration for tracing a reading. The sample paths and values are fictional and do not document any plant installation.
 
 ## Follow one reading
 
-This simplified example shows two measurement paths. It illustrates the distinction between a sensor signal and a digital communication link. The actual plant layout is private.
+[Download the project ZIP](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip), extract it and open **cooling-lab/demo.html**. Try the temperature path first, then switch to the power meter.
 
-```mermaid
-flowchart LR
-    T["Temperature sensor"] -->|"Sensor signal"| D["Acquisition unit"]
-    D -->|"Digital reading"| M["Monitoring system"]
-    P["Power meter"] -->|"Example reading"| C["Communications converter"]
-    C -->|"Forwarded reading"| M
-```
+[![At six seconds, the acquisition unit has a new temperature and the display still shows the sample from two seconds.](preview.png)](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip)
 
-| Question | What to check in a simulation |
+| Scenario | What to watch |
 | --- | --- |
-| Did the value change at the source? | Compare the instrument display with the last recorded sample. |
-| Did the change reach the next device? | Follow the connection from the instrument to the acquisition or communication interface. |
-| Did the display interpret the value correctly? | Compare the units, scaling and time of the reading. |
+| Steady value | The value holds steady, but each timestamp advances. |
+| Updates stop | At 6 s, the first two stages have a reading from 6 s. The display still shows the sample from 2 s. |
+| Wrong scale | All timestamps agree, but the display shows ten times the incoming value. |
 
-A frozen display and a stable measurement can look identical. An update time alongside the value helps tell them apart.
+I simplified the lab into two paths for this example. The temperature path starts with a sensor and an acquisition unit. The power path starts with a meter and a converter. The values and timing are invented, and the demo runs offline. Plant drawings, addresses and equipment configurations remain private.
 
-[All engineering projects](../)
+[Compare two cooling tests](../performance-test/) · [All engineering projects](../)

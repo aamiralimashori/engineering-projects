@@ -2,26 +2,28 @@
 
 **Dawlance · Graduate engineering traineeship · 2026** · Python, pandas, Streamlit and Plotly
 
-How long should a refrigerator run before a technician has enough evidence to assess its performance? I built a dashboard to compare Short Performance Test (SPT) readings over time, highlight unusual values against statistical limits and estimate the testing time for each unit.
+How long does a refrigerator need to stay on the test bench? At Dawlance I built a dashboard to compare test runs, look for readings outside statistical limits and estimate the time each unit needed.
 
 ## A small experiment you can repeat
 
-I wrote a separate example for this repository to show why one reading can be misleading. The [input data](readings.csv) are invented. Both signals enter the shaded band at minute 6, but one briefly moves outside it at minute 10.
+I wrote a separate example around a single question. If two units reach the same temperature range at the same time, do they finish the test together?
 
-![Two temperature curves sampled every two minutes. The interrupted run needs six extra minutes to confirm three consecutive readings inside the band.](comparison.svg)
+[Download the project ZIP](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip), extract it and open **performance-test/demo.html**. Change the second run’s reading at minute 10 or remove it entirely.
 
-The example uses a deliberately simple rule. Look for **three consecutive samples between 3.5 and 4.5 °C**, including the boundaries. Record the minute of the third sample. A missing sample breaks the sequence.
+[![Two simulated runs enter the band at six minutes. The second run leaves it at ten minutes and needs six more minutes to complete the check.](preview.png)](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip)
 
-| Simulated run | First sample inside band | First complete window |
-| --- | --- | --- |
-| Steady | 6 min | 10 min |
-| Interrupted | 6 min | 16 min |
+The rule here is simple. I count three consecutive samples between 3.5 and 4.5 °C, including the limits. Each sample is two minutes apart. A missing or out-of-range value breaks the sequence.
 
-The six-minute difference belongs only to this example. The sample count, temperatures and rule are illustrative. They are independent of the original dashboard’s industrial limits, statistical method and pass/fail logic.
+| Run | First sample inside the band | First complete window | Finish |
+| --- | --- | --- | --- |
+| Steady | 6 min | 6, 8 and 10 min | 10 min |
+| Interrupted | 6 min | 12, 14 and 16 min | 16 min |
+
+Move the 4.9 °C point down to 4.3 °C. Both runs now finish the check at minute 10. The original readings, the six-minute difference and the rule in this demo are illustrative. They do not describe production limits or a measured time saving at Dawlance.
 
 ## Run locally
 
-Use Python 3.10 or later. No additional packages or network access are needed. From this directory, run
+Open the extracted `performance-test` folder. The Python replay uses the standard library in Python 3.10 or later.
 
 ```sh
 python analyse.py
@@ -29,8 +31,6 @@ python -m unittest -v
 python plot.py
 ```
 
-Try changing the interrupted reading at minute 10 from 4.9 to 4.3 in a copy of the data. Run `python analyse.py copy.csv`. Both runs should now complete the first window at minute 10.
+To test your own variation, copy [readings.csv](readings.csv) to `copy.csv` and run `python analyse.py copy.csv`. Use increasing minutes on the two-minute schedule. Leave missing readings blank. The browser has its own copy of the example data. The plot script regenerates the [static chart](comparison.svg) from the bundled CSV.
 
-The script accepts the same three-column format as the example. It expects an increasing sequence of minutes from a two-minute sampling schedule. A blank temperature means the sample is missing. The plot script regenerates the chart for the bundled example.
-
-[All engineering projects](../)
+[Trace a measurement in the lab](../cooling-lab/) · [All engineering projects](../)

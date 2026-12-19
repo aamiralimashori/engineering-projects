@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aamir Ali · Engineering projects</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7f8;display:flex;flex-direction:column;height:100vh;height:100dvh;color:#fff;font:16px "Segoe UI",Arial,sans-serif}
+header{background:#122c3a}
+nav{max-width:1020px;margin:auto;padding:13px clamp(16px,4vw,44px);display:flex;align-items:center;gap:16px}
+strong{font-size:19px;letter-spacing:-.2px}
+small{color:#b8d3df;margin-left:12px;font-size:14px}
+#position{margin-left:auto;color:#c9e5e1;font-variant-numeric:tabular-nums}
+.controls{display:flex;gap:7px}
+select,button{font:600 15px "Segoe UI",Arial,sans-serif;border:1px solid #68828c;background:#204354;color:white;border-radius:9px;padding:8px 12px;min-height:42px;min-width:0;cursor:pointer}
+select{width:255px}
+button{font-size:18px;width:44px}
+button:hover{background:#366476}
+:focus-visible{outline:3px solid #f1b67c;outline-offset:2px}
+iframe{border:none;flex:1;width:100%;background:#f5f7f8;min-height:0}
+@media(max-width:810px){small{display:none}}
+@media(max-width:580px){nav{flex-wrap:wrap;gap:8px;padding:10px 16px}strong{font-size:17px}#position{font-size:14px}.controls{width:100%}select{flex:1;width:0;font-size:14px}button{padding:6px}select,button{min-height:40px}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Project navigation">
+<div><strong>Aamir Ali</strong><small>Engineering projects</small></div>
+<span id="position" aria-live="polite"></span>
+<div class="controls">
+<button id="prev" aria-label="Previous project">←</button>
+<select id="choose" aria-label="Choose a project"></select>
+<button id="next" aria-label="Next project">→</button>
+</div></nav></header>
+<noscript>Open this file in a browser with JavaScript enabled to use the interactive projects.</noscript>
+<iframe title="Engineering demonstration" id="screen"></iframe>
+<script>
+"use strict";
+const pages=/*PAGES*/[];
+const choose=document.getElementById("choose"),screenFrame=document.getElementById("screen");
+for(const [key,title] of pages) choose.add(new Option(title,key));
+function display(){
+  const index=Math.max(0,pages.findIndex(([key])=>location.hash==="#"+key));
+  const [key,title,doc]=pages[index];
+  document.title=title+" · Aamir Ali";
+  choose.value=key;
+  document.getElementById("position").textContent=(index+1)+" / "+pages.length;
+  screenFrame.title=title+" interactive demonstration";
+  screenFrame.srcdoc=doc;
+}
+function step(delta){
+  const index=(choose.selectedIndex+delta+pages.length)%pages.length;
+  location.hash=pages[index][0];
+}
+choose.onchange=()=>step(0);
+document.getElementById("prev").onclick=()=>step(-1);
+document.getElementById("next").onclick=()=>step(1);
+window.addEventListener("hashchange",display);
+if(pages.length) display();
+</script>
+</body>
+</html>

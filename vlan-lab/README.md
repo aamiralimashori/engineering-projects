@@ -2,11 +2,17 @@
 
 **MUET · Computer communication networks lab · Cisco Packet Tracer · 2025**
 
-I built a network with six PCs and three switches, assigned the access ports to VLANs and compared ping results with the port assignments. The useful part of the exercise was changing one setting at a time to distinguish a VLAN mismatch from an IP subnet mismatch.
+In my lab exercise I placed six PCs on two access switches and linked both switches through a central one. The surprise was that two PCs on opposite sides of the diagram could share a network while two neighbours on the same switch belonged to different groups.
+
+## Explore the diagram
+
+[Download the project ZIP](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip), extract it and open **vlan-lab/demo.html**. Choose one of the four examples. The dark boxes mark the selected pair.
+
+[![PC2 and PC5 are connected to different access switches. Both belong to VLAN 20 and the same illustrated subnet.](preview.png)](https://github.com/aamiralimashori/engineering-projects/archive/refs/heads/main.zip)
 
 ## Recreate the exercise
 
-Use a central switch with trunk links to two access switches. Allow VLANs 10, 20 and 30 on both links. Use the following example addresses, a /24 mask and no inter-VLAN router. These addresses are illustrative.
+The classroom diagram has two trunks carrying VLANs 10, 20 and 30. The example addresses use a /24 mask. There is no router in the diagram.
 
 | VLAN | Left switch | Right switch |
 | --- | --- | --- |
@@ -16,15 +22,13 @@ Use a central switch with trunk links to two access switches. Allow VLANs 10, 20
 
 ## Connectivity checks
 
-Wait for the links to come up, then compare your results with these expected outcomes.
+| Example | Expected outcome in this layout |
+| --- | --- |
+| PC2 and PC5 | Same VLAN and subnet across the switches. |
+| PC2 and PC1 | Different VLANs and subnets on the same switch. |
+| PC1 assigned to VLAN 20 with its original address | VLAN labels agree, but the subnet labels differ. |
+| PC1 in VLAN 20 with address 192.168.20.11/24 | Both labels now match PC2. |
 
-| Test | Expected | Reason |
-| --- | --- | --- |
-| PC2 to PC5 | Reachable | The trunks carry VLAN 20 between the two switches. |
-| PC2 to PC1 | Unreachable | The two local ports belong to different VLANs and no router connects them. |
-| Move PC1 to VLAN 20, keeping its old IP. Repeat the test. | Unreachable | The ports now share a VLAN, but the two IP addresses are in different subnets. |
-| Change PC1 to 192.168.20.11/24 and retry from PC2. | Reachable | The VLAN and IP subnet now both match. |
-
-If the same-VLAN test fails, check the port assignments, the VLANs allowed on both trunks and the host masks before changing anything else.
+I used these cases to keep track of two separate settings during the lab. The browser diagram compares fixed labels offline. It contains no live devices or captured traffic.
 
 [All engineering projects](../)
